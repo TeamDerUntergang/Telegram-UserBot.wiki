@@ -6,8 +6,8 @@ Bu rehberde sizlere nasıl kendi Telegram userbotunuza sahip olabileceğini anla
 
 
 ## İhtiyacınız Olan Şeyler:
-* Bir GitHub hesabı
-* Bir Heroku hesabı
+* [Bir GitHub hesabı](https://github.com/join)
+* [Bir Heroku hesabı](https://signup.heroku.com/login)
 * Telegram'dan alınmış olan API_HASH ve API_KEY
 
 
@@ -25,6 +25,7 @@ Bu rehberde sizlere nasıl kendi Telegram userbotunuza sahip olabileceğini anla
 
 ## Botu Kurmaya Başlama:
 ### Yöntem 1: Heroku Yöntemi
+Not: Bu yöntem gereksiz yere uzun zaman aldığından dolayı Linux yöntemini kullanmanızı tavsiye ederiz.
 * GitHub'a girin ve hesabınızla oturum açın.
 * Soldaki Repositories sekmesindeki yeşil renkli New butonuna basarak yeni bir repo oluşturmaya başlayın.
 * Repoya istediğiniz bir isim verin, Private olarak ayarlayın.
@@ -75,22 +76,5 @@ Sırasıyla telefon numaranızı (+905xxxxxxxxx şeklinde), Telegram API anahtar
 ![](https://i.hizliresim.com/tEVh1V.png)
 
 
-## UserBotu Güncel Tutmak:
-Botunuza güncelleme gelip gelmediğini .update komutuyla kontrol edebilirsiniz. Eğer bu yöntemi kullandıysanız .update now yazarak botu güncelleyemezsiniz. Botu güncellemek için şöyle yapmanız gerekli:
-* Heroku uygulamanıza girip Deploy sekmesinden GitHub hesabınızı ve reponuzu Heroku'ya bağlayın.
-* Aşağıdan Automatic Deploy'u seçin.
-* Termux'a pkg install git komutu ile git'i kurun veya kullandığınız Linux dağıtımının paket yöneticisinden git'i yükleyin.
-* Artık her güncelleme geldiğinde Termux uygulamasından veya herhangi bir Linux dağıtımının terminalinden şunları yazmanız gerekli:
-> git clone https://github.com/kullanıcıadınız/reponuz.git
-
-> cd reponuz
-
-> git remote add upstream https://github.com/TeamDerUntergang/Telegram-UserBot
-
-> git pull upstream seden
-
-> git push
-
-
-### Bu rehber, Kryptic'in hazırlamış olduğu bu rehberin erdemozdemir98 (mituX) tarafından çevrilmiş halidir. Lütfen rehberi çalmadan önce ona fikrinizi sorun :)
+### Bu rehber, Kryptic'in hazırlamış olduğu bu rehberin erdemozdemir98 (mituX) tarafından çevrilmiş halidir. Lütfen rehberi çalmadan önce ona fikrini sorun :)
 
