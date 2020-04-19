@@ -6,7 +6,6 @@ Bu rehberde sizlere nasıl kendi Telegram userbotunuza sahip olabileceğini anla
 
 
 ## İhtiyacınız Olan Şeyler:
-* [Bir GitHub hesabı](https://github.com/join)
 * [Bir Heroku hesabı](https://signup.heroku.com/login)
 * Telegram'dan alınmış olan API_HASH ve API_KEY
 
@@ -24,45 +23,15 @@ Bu rehberde sizlere nasıl kendi Telegram userbotunuza sahip olabileceğini anla
 
 
 ## Botu Kurmaya Başlama:
-### Yöntem 1: Heroku Yöntemi
-Not: Bu yöntem gereksiz yere uzun zaman aldığından dolayı Linux yöntemini kullanmanızı tavsiye ederiz.
-* GitHub'a girin ve hesabınızla oturum açın.
-* Soldaki Repositories sekmesindeki yeşil renkli New butonuna basarak yeni bir repo oluşturmaya başlayın.
-* Repoya istediğiniz bir isim verin, Private olarak ayarlayın.
-* Bir sonraki adımda Import Code seçeneğini seçin, ve açılan sayfaya şu linki yapıştırın: [https://github.com/TeamDerUntergang/Telegram-UserBot](https://github.com/TeamDerUntergang/Telegram-UserBot)
-* Begin Import butonuna basın ve reponuz oluşturulurken birkaç dakika bekleyin.
-* Kodu içe aktarma bittikten sonra reponuza girin, userbot klasöründeki _init_.py dosyasını kalem simgesine tıklayarak düzenleyin ve 45. veya 47. satırdaki
-___________LUTFEN_______BU_____SATIRI_____SILIN__________ yazısını silin.
-> Böyle görünmeli:
-
-![](https://i.hizliresim.com/3likxS.jpg)
-* Ardından biraz daha aşağı inin ve 52-54 veya 54-55. satırlardaki API_KEY ve API_HASH kısımlarını kendi değerleriniz ile doldurun. Yazdıklarınızı tırnak içine almayı unutmayın.
-> Böyle görünmeli:
-
-![](https://i.hizliresim.com/NWkVHG.png)
-* Sayfanın altındaki yeşil renkli Commit changes butonuna tıklayarak yaptığınız değişiklikleri kaydedin.
-* Şimdi Heroku'ya girin, hesabınızla giriş yapın ve New kutucuğundan Create a new app seçeneğine tıklayın.
-* Uygulamanıza canınızın istediği bir isim verin ve istediğiniz bölgeyi seçin.
-* Uygulamanız oluşturulunca Deploy sekmesinden GitHub'ı seçin ve GitHub hesabınız ile userbot için açtığınız gizli repoyu Heroku'ya bağlayın.
-* Ardından aşağıdaki Deploy Branch butonuna basın. İşlem bitince More sekmesinden Run Console'a tıklayın.
-* Konsola aşağıdaki komutu girin:
-> python3 GenerateStringSession.py
-* Telefon numaranızı başına +90 koyarak ve boşluk bırakmadan girin ve Enter'a basın.
-* Gelen doğrulama kodunu konsola yapıştırıp Enter'a basın ve Save session'a tıklayın.
-* Aldığınız, bir rakamla başlayan ve = işaretiyle biten string session'u bir yere kopyalayın.
-* Oluşturduğunuz Heroku uygulamasını ve GitHub reposunu silin.
-* Bu bölümdeki ilk beş adımı yeniden uygulayın, fakat bu sefer Private yerine Public seçeneğini seçin.
-
-
-### Yöntem 2: Linux Yöntemi (Tavsiye Edilen Yöntem)
-Şimdilik Heroku ile uğraşmak istemiyorsanız string session'u Linux komut satırı üzerinden de alabilirsiniz. Android cihazlarda bunu yapmak için Google Play Store'dan Termux adlı uygulamayı indirin ve şu komutu kopyalayıp Termux komut satırına yapıştırın:
+### Linux ile String Session Almak
+String session'u Linux komut satırı üzerinden alabilirsiniz. Android cihazlarda bunu yapmak için Google Play Store'dan Termux adlı uygulamayı indirin ve şu komutu kopyalayıp Termux komut satırına yapıştırın:
 > pkg install git && pkg install python && pip3 install telethon && git clone https://github.com/TeamDerUntergang/Telegram-UserBot && cd Telegram-UserBot && pip3 install python-dotenv && pip3 install requests && python3 GenerateStringSession.py
 
 Sırasıyla telefon numaranızı (+905xxxxxxxxx şeklinde), Telegram API anahtarınızı, API hash'inizi ve Telegram'dan gelen doğrulama kodunu girin. Size verilecek olan uzun, bir rakamla başlayıp = ile biten string session değerini bir yere kopyalayın.
 
 
 ## Botu Heroku'ya Deploy Etme:
-* Yeni oluşturduğunuz repoya gidin, aşağı kaydırın ve mor renkli Deploy to Heroku butonuna tıklayın.
+* [Seden botunun git reposuna](https://github.com/TeamDerUntergang/Telegram-UserBot) gidin ve mor renkli Deploy to Heroku butonuna tıklayın.
 * Uygulamanıza bir isim verin ve bir bölge seçin. (Avrupa seçmenizi öneririm.)
 * Aşağıdaki API_KEY ve API_HASH kutucuklarını doldurun.
 * python3 GenerateStringSession.py komutuyla elde ettiğimiz string session'u da STRING_SESSION kutucuğuna yapıştırın.
