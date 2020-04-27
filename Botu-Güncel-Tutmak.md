@@ -11,11 +11,25 @@ Bu değişkenleri tanımlamanın iki farklı yolu var. Ya botu kurarken Heroku'n
 * Değişken listesinin en altındaki boş sekmeye gelin KEY kısmına değişkenin adını (örneğin HEROKU_APPNAME), VALUE kısmına ise değişkenin değerini girin (örneğin erdem-userbot).
 * Botun yeniden başlaması için birkaç dakika bekleyin.
 
-Eğer Seden botunuzu 18 Nisan 2020 tarihinden önce kurduysanız yeni nesil güncelleyici için temiz bir kurulum yapmanız tavsiye edilir. Fakat botu baştan kurmak istemiyorsanız biraz daha uzun bir yolla botu yeni güncelleyicinin olduğu sürüme elle getirebilirsiniz. Linux sisteminize aşağıdaki komutları girin: (Android cihazlarda Termux uygulamasını kullanabilirsiniz.)
-* git clone https://github.com/kullanıcıadınız/reponuz.git
-* cd reponuz
-* git remote add upstream https://github.com/TeamDerUntergang/Telegram-UserBot
-* git pull upstream seden
-* git push
 
-Bu komutlarla botu güncelledikten sonra yukarıda anlatıldığı gibi gerekli değişkenleri tanımlayın. Yeni güncelleyiciyi kullanabilir olacaksınız.
+## Botu Linux ile güncellemek
+Eğer Seden botunuzuz Heroku ile güncellenmiyor ise Linux ile elle güncelleyebilirsiniz. Linux sisteminize aşağıdaki komutları girin: (Android cihazlarda Termux uygulamasını kullanabilirsiniz.)
+
+>  $ git clone https://github.com/kullanıcıadınız/reponuz.git
+
+>  $ cd reponuz
+
+>  $ git remote add upstream https://github.com/TeamDerUntergang/Telegram-UserBot
+
+>  $ git pull upstream seden
+
+>  $ git push
+
+Bu komutlarla bot reponuzu güncelledikten sonra Heroku hesabınıza giriş yapın. Giriş yaptıktan sonra botu kurduğunuz uygulamayı seçin. Uygulama içinden "**Deploy**" kısmına girmeniz gerekiyor.
+![](https://i.hizliresim.com/HBGtiH.png)
+
+Bu kısımda GitHub hesabınızı bağlamanız gerekiyor. Aşağıya inip "**Deployment method**" kısmından GitHub seçin ve hesabınıza giriş yapıp GitHub hesabınızı Heroku ile bağlantılı tutun. Hesap bağlayınca fork ettiğiniz repoyu seçip "**Connect**" butonuna basın. Artık fork ettiğiniz repo Heroku ile bağlantılı oldu.
+![](https://i.hizliresim.com/DPzjbz.png)
+Sayfanın en aşağısına inerek "**Deploy Branch**" butonuna basın. Böylelikle veri kaybı olmadan fork reponuzu deploy eder.
+![](https://i.hizliresim.com/vQCSrs.png)
+Deploy işlemi 3-4dk sürebilir sabırla bekleyin. İşlem bitince botunuz güncellenmiş olacaktır.
