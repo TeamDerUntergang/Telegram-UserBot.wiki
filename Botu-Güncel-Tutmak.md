@@ -25,6 +25,8 @@ Eğer Seden botunuzuz Heroku ile güncellenmiyor ise Linux ile elle güncelleyeb
 
 >  $ git push
 
+### NOT: **Eğer klonladığınız repo dizini zaten mevcut ise 2. adımdan devam edin. (Bknz. 2. adım cd reponuz)**
+
 Bu komutlarla bot reponuzu güncelledikten sonra Heroku hesabınıza giriş yapın. Giriş yaptıktan sonra botu kurduğunuz uygulamayı seçin. Uygulama içinden "**Deploy**" kısmına girmeniz gerekiyor.
 ![](https://i.hizliresim.com/HBGtiH.png)
 
