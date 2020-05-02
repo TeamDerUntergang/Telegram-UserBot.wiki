@@ -37,7 +37,7 @@ Sırasıyla telefon numaranızı (+905xxxxxxxxx şeklinde), Telegram API anahtar
 * python3 GenerateStringSession.py komutuyla elde ettiğimiz string session'u da STRING_SESSION kutucuğuna yapıştırın.
 * Diğer kutucukları doldurmanız zorunlu değil, aşağıdaki mor renkli Deploy app butonuna basabilirsiniz.
 * İşlem bittiğinde ekrana gelen kutucuklardan View yazana tıklayın ve Resources sekmesine girin.
-* worker /bin/sh -c python3\ -m\ userbot yazan kutunun en sağındaki kaleme tıklayarak onu açık hale getirin ve Confirm'e tıklayın.
+* worker /bin/sh -c python3\ main.py yazan kutunun en sağındaki kaleme tıklayarak onu açık hale getirin ve Confirm'e tıklayın.
 * Yukarıdaki More kutucuğundan View Logs'u seçin ve aşağıdaki mesaj gelene kadar bekleyin, gelmezse bu Telegram grubundan yardım alabilirsiniz.
 > Botunuz çalışıyor! Herhangi bir sohbete .alive yazarak test edebilirsiniz. Yardıma ihtiyacınız varsa, grubumuza gelin t.me/SedenUserBotSupport
 
