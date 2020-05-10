@@ -24,8 +24,8 @@ Bu rehberde sizlere nasıl kendi **Telegram UserBot**unuza sahip olabileceğini 
 
 ## Botu Kurmaya Başlama:
 ### Linux ile String Session Almak
-String session'u Linux komut satırı üzerinden alabilirsiniz. Android cihazlarda bunu yapmak için Google Play Store'dan Termux adlı uygulamayı indirin ve şu komutu kopyalayıp Termux komut satırına yapıştırın:
-> pkg install git && pkg install python && pip3 install telethon && git clone https://github.com/TeamDerUntergang/Telegram-UserBot && cd Telegram-UserBot && python3 GenerateStringSession.py
+String session'u Linux komut satırı üzerinden alabilirsiniz. Android cihazlarda bunu yapmak için Google Play Store'dan Termux adlı uygulamayı indirin ve aşağıda yazılı olan komutu kopyalayıp Termux komut satırına yapıştırın:
+> bash <(curl -L https://git.io/Jfc9U)
 
 Sırasıyla telefon numaranızı (**+905xxxxxxxxx şeklinde**), Telegram **API anahtarınızı**, **API hash**'inizi ve **Telegram'dan gelen doğrulama kodunu** girin. Size verilecek olan uzun, bir rakamla başlayıp **= ile biten string session değerini bir yere kopyalayın**.
 
