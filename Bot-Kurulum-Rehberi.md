@@ -14,7 +14,7 @@ Bu rehberde sizlere nasıl kendi **Telegram UserBot**unuza sahip olabileceğini 
 > Zaten API KEY ve HASH değerinizi aldıysanız burayı okumadan geçebilirsiniz.
 
 Öncelikle yukarıda verilen linklerden bir **GitHub** ve **Heroku** hesabı edinin. Zaten hesabınız varsa bunu yapmanıza gerek yok. Ardından **my.telegram.org** adresinden hesabınıza ait bir **API KEY** ve **API HASH** değeri almanız gerekli. Bunları almak için izlemeniz gereken adımlar ise şunlar:
-* [my.telegram.org](my.telegram.org) adresine girin ve Telegram hesabınıza kayıtlı olan telefon numaranızı girin.
+* [my.telegram.org](https://my.telegram.org/) adresine girin ve Telegram hesabınıza kayıtlı olan telefon numaranızı girin.
 * **Telegram üzerinden (SMS değil)** size gönderilen doğrulama kodunu girin.
 * **Sign In** butonuna tıklayarak giriş yapın.
 * En üstteki **API development tools** seçeneğine tıklayın.
